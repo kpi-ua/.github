@@ -1,8 +1,9 @@
-Jira: [KBX-0000](https://kpiua.atlassian.net/browse/KBX-0000)
+Issue: KBX-0000
 
 <!--
-  Put the key from the branch in both places above; never invent one. Where the repository makes Jira optional
-  (.github/kpi-rules.json), drop the line. Title: the lead commit's subject. Delete these hints before you submit.
+  The ticket from the branch: a Jira key such as KBX-123, or a GitHub issue as #123. Never invent one; where the
+  repository makes Jira optional (.github/kpi-rules.json) and there is no ticket, drop the line.
+  Title: the lead commit's subject. Delete these hints before you submit.
 -->
 
 ## Summary
