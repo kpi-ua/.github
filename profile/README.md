@@ -1,3 +1,3 @@
-## Welcome to Igor Sikorsky Kyiv Polytechnic Institute 👋
+# Welcome to Igor Sikorsky Kyiv Polytechnic Institute 👋
 
-This is place for our open source projects ❤️
+This is the home of our open-source projects ❤️
